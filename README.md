@@ -1,16 +1,16 @@
-## Hi there 👋
+# Merhaba, ben Feride 👋
 
-<!--
-**ferideseval/ferideseval** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ridebase'de motosiklet sürücüleri ve servis ustaları için geliştirilen uygulamaların kalite ve kullanıcı deneyimi tarafındayım.
 
-Here are some ideas to get you started:
+### Neler yapıyorum
+- 🧪 **Test:** Yeni sürümleri yayın öncesi Android ve web üzerinde test ediyorum, bulduğum hataları yeniden üretilebilir adımlarla issue olarak açıyorum.
+- 🎨 **Arayüz tasarımı:** Web ve mobil uygulama ekranları tasarlıyorum.
+- 🌐 **Web:** Web siteleri tasarlayıp geliştiriyorum.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Kullandığım araçlar
+GitHub · Visual Studio Code · Android · HTML · CSS · JavaScript
+
+### İletişim
+💼 [LinkedIn](https://www.linkedin.com/in/feride-seval)
+
+📩 Web ve mobil arayüz projeleri için ulaşabilirsiniz.
